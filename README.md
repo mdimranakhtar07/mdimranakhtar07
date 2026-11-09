@@ -35,7 +35,7 @@ Python · PyTorch · Hugging Face (Transformers / PEFT / Datasets) · FAISS · N
 - Papers in my backlog: Speculative Decoding, Self-Rewarding LMs, ORPO
 
 ### Get in touch
-- Email: aitrendz07@gmail.com
+- Email: mdimranakhtar07@gmail.com
 - Open to: collaborating on open-source ML tooling, study groups for paper reading
 
 <sub>*"The best way to understand something is to build it, break it, and write about what broke."*</sub>
